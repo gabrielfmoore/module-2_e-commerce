@@ -112,8 +112,12 @@ button:active {
   border-radius: 4px;
 }
 
+.nav__link:hover {
+  text-decoration: underline;
+}
+
 .nav__link--primary:hover {
-  text-decoration: none;
+  text-decoration: none !important;
 }
 
 .btn__menu {
@@ -459,6 +463,16 @@ select {
   font-size: 60px;
   color: #7342d6;
 }
+
+.books__loading--spinner {
+  display: none !important;
+}
+
+.books__loading .books__loading--spinner {
+  display: block !important;
+}
+
+
 
 .fa-spinner {
   animation: rotate 600ms infinite linear;

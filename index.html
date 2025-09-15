@@ -20,9 +20,11 @@
           <img class="logo" src="./assets/Library.svg" alt="" />
           <ul class="nav__links">
             <li>
-              <a class="nav__link nav__links--primary" href="#">Home</a>
-              <a class="nav__link nav__links--primary no-cursor" href="#">Contact</a>
-              <a class="nav__link nav__links--primary" href="#featured">Books</a>
+              <a class="nav__link" href="#">Home</a>
+              <a class="nav__link no-cursor" href="#">Contact</a>
+              <a class="nav__link nav__link--primary" href="books.html"
+                >Books</a
+              >
             </li>
           </ul>
         </div>
@@ -38,10 +40,14 @@
               <a class="menu__link" onclick="closeMenu()" href="#">Home</a>
             </li>
             <li class="menu__list">
-              <a class="menu__link no-cursor" onclick="closeMenu()" href="#">Contact</a>
+              <a class="menu__link no-cursor" onclick="closeMenu()" href="#"
+                >Contact</a
+              >
             </li>
             <li class="menu__list">
-              <a class="menu__link" onclick="closeMenu()" href="#featured">Books</a>
+              <a class="menu__link" onclick="closeMenu()" href="books.html"
+                >Books</a
+              >
             </li>
           </ul>
         </div>
@@ -53,7 +59,9 @@
             <h2>
               Find your dream book with <span class="purple">Library</span>
             </h2>
-            <button class="btn">Browse books</button>
+            <button class="btn" onclick="window.location.href='#featured'">
+              Browse Books
+            </button>
           </div>
           <figure class="header__img--wrapper">
             <img src="./assets/Undraw_Books.svg" alt="" />
@@ -342,7 +350,9 @@
         <h2 class="section__title">
           Explore more <span class="purple">Books</span>
         </h2>
-        <button class="btn">Browse Books</button>
+        <button class="btn" onclick="window.location.href='books.html'">
+          Browse Books
+        </button>
       </section>
     </main>
     <footer>
